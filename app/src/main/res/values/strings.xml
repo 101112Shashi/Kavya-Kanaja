@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kavya-Kanaja</string>
+    <string name="poem_of_the_day">ಇಂದಿನ ಕವನ</string>
+    <string name="listen_learn">ಕೇಳಿ ಕಲಿಯಿರಿ</string>
+    <string name="bhavartha">ಭಾವಾರ್ಥ</string>
+    <string name="poets_corner">ಕವಿಗಳ ಮೂಲೆ</string>
+    <string name="word_meanings">ಪದಗಳ ಅರ್ಥ</string>
+    <string name="play_audio">ಪ್ಲೇ</string>
+    <string name="pause_audio">ವಿರಾಮ</string>
+</resources>
