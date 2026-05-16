@@ -69,7 +69,7 @@ It promotes regional language preservation, creative expression, and national pr
 
 -Offline GenAI logic (no API used)
 
-=Supports multiple poetry moods and styles
+-Supports multiple poetry moods and styles
 
 
 📚 Poetry Categories
