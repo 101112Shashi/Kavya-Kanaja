@@ -18,25 +18,14 @@ Features
 ## **DOCUMENTATION FOR PRESENTATION & VIVA**
 
 ### **📘 For CODE WALKTHROUGH:**
-**`CODE_WALKTHROUGH_GUIDE.md`** ← **START HERE!**
+ **START HERE!**
 - File-by-file explanation of entire project
 - What each code file does and why
 - How the date-based algorithm works
 - Line-by-line code explanations
 - Perfect for understanding project structure
 
-### **🎤 For VIVA QUESTIONS:**
-**`VIVA_QUESTIONS_ANSWERS.md`** ← **MUST READ!**
-- 25+ common questions professors ask
-- Ready-to-use answers
-- Technical concepts explained simply
-- Tips for handling difficult questions
-- What to do when you don't know an answer
 
-## **For QUICK REFERENCE:**
-- `PROJECT_SUMMARY.md` - Project overview
-- `FINAL_PROJECT_STATUS.md` - Requirements checklist
-- `HOW_TO_DEMONSTRATE.md` - Demo guide
 
 ## Preparation Checklist
 1. Read `CODE_WALKTHROUGH_GUIDE.md` - Understand all code
