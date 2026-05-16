@@ -26,13 +26,6 @@ Features
 - Perfect for understanding project structure
 
 
-
-## Preparation Checklist
-1. Read `CODE_WALKTHROUGH_GUIDE.md` - Understand all code
-2. Read `VIVA_QUESTIONS_ANSWERS.md` - Prepare for questions
-3. Test app on device - Make sure everything works
-4. Practice changing date - Show poem rotation
-
 ## All Requirements Met
 -50+ Kannada poems
 -Date-based rotation
@@ -63,61 +56,61 @@ It promotes regional language preservation, creative expression, and national pr
 
 🏠 Poetry Home
 
-Explore curated Kannada poems
+-Explore curated Kannada poems
 
-Category-wise browsing
+-Category-wise browsing
 
-Simple and clean reading interface
+-Simple and clean reading interface
 
 
 ✍️ AI Poetry Generator
 
-Generate poems based on user-given themes
+-Generate poems based on user-given themes
 
-Offline GenAI logic (no API used)
+-Offline GenAI logic (no API used)
 
-Supports multiple poetry moods and styles
+=Supports multiple poetry moods and styles
 
 
 📚 Poetry Categories
 
-Nature 🌿
+-Nature 🌿
 
-Patriotism 🇮🇳
+-Patriotism 🇮🇳
 
-Love ❤️
+-Love ❤️
 
-Emotions 😊
+-Emotions 😊
 
-Culture 🪔
+-Culture 🪔
 
-Motivational 🌟
+-Motivational 🌟
 
 
 💾 Save Your Poems
 
-Save favorite poems locally using Room Database
+-Save favorite poems locally using Room Database
 
-Create your personal poetry collection
+-Create your personal poetry collection
 
 
 🔍 Smart Search
 
-Search poems by title, keyword, or theme
+-Search poems by title, keyword, or theme
 
 
 📊 Usage Insights
 
-Track number of poems generated
+-Track number of poems generated
 
-Track most viewed categories
+-Track most viewed categories
 
 
 💾 Offline Functionality
 
-Works completely offline
+-Works completely offline
 
-All poems and data stored securely in local database
+-All poems and data stored securely in local database
 
 
 
@@ -140,11 +133,11 @@ Encourages reading and writing Kannada poems in a digital format.
 
 ✍️ Creative Expression
 
-Helps users generate their own poems using AI logic.
+-Helps users generate their own poems using AI logic.
 
-🇮🇳 Cultural & National Pride
+-🇮🇳 Cultural & National Pride
 
-Promotes Indian culture, emotions, and patriotism through poetry.
+-Promotes Indian culture, emotions, and patriotism through poetry.
 
 
 ---
@@ -176,17 +169,17 @@ The app uses a rule-based GenAI sentence construction model and word bank system
 
 🎨 UI Design
 
-The application follows a Traditional & Cultural Theme 🪔📜
+-The application follows a Traditional & Cultural Theme 🪔📜
 
-Design Highlights:
+-Design Highlights:
 
-Soft saffron and parchment color palette
+-Soft saffron and parchment color palette
 
-Clean reading cards and layouts
+-Clean reading cards and layouts
 
-Simple Kannada-friendly navigation
+-Simple Kannada-friendly navigation
 
-Minimal and responsive UI with Jetpack Compose
+-Minimal and responsive UI with Jetpack Compose
 
 
 
